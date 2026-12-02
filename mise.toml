@@ -1,5 +1,5 @@
 [tools]
-dprint = "0.64.3"
+dprint = "0.66.1"
 just = "1.59.0"
 node = "26.13.0"
 pnpm = "12.16.1"
